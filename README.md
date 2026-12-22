@@ -36,6 +36,7 @@ Whether you are an independent landlord, a large enterprise property manager, or
 - [💖 Support & Sponsorship](#-support--sponsorship)
 - [⚠️ Disclaimer](#️-disclaimer)
 - [📈 Star History](#-star-history)
+- [NestPlot](https://nestplot.com) - Operator software for property management, self-storage, parking and RV/boat — tenants pay you directly through your own Stripe (0% platform fee).
 
 ---
 
